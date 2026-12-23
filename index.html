@@ -686,7 +686,7 @@
               <div class="form">
                 <div id="sendregistration">You have been successfully registered for D<sup>3</sup>Mat Workshop 2027. Thank you!</div>
                 <div id="errorregistration"></div>
-                <form role="form" class="registrationForm" id="registration-form">
+                <form role="form" class="registrationForm" id="registration-form" enctype="multipart/form-data">
                   <div class="form-row">
                     <div class="form-group col-md-2">
                       <label for="reg-title" class="form-label">Title <span class="text-danger">*</span></label>
@@ -766,6 +766,16 @@
                       <label for="reg-txid" class="form-label">Transaction ID</label>
                       <input type="text" class="form-control" name="entry.1647878990" id="reg-txid"
                         placeholder="UTR / Reference Number">
+                    </div>
+                    <div class="form-group col-md-6">
+                      <label for="reg-proof" class="form-label">Fee Transfer Proof (PDF / Image)</label>
+                      <input type="file" class="form-control-file reg-file-input" name="paymentProof" id="reg-proof"
+                        accept=".pdf,application/pdf,image/jpeg,image/png,image/webp,image/gif"
+                        aria-describedby="reg-proof-help">
+                      <small id="reg-proof-help" class="form-text text-muted">
+                        Accepted formats: PDF, JPG, PNG, WebP (max 10 MB).
+                      </small>
+                      <div class="validation"></div>
                     </div>
                     <div class="form-group col-12">
                       <div class="form-check">

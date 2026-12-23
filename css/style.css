@@ -1266,6 +1266,33 @@ body.mobile-nav-active #mobile-nav-toggle {
   padding: 0;
 }
 
+#registration .form input[type="file"].reg-file-input {
+  display: block;
+  width: 100%;
+  padding: 6px 10px;
+  background: #fff;
+  border: 1px solid var(--color-border);
+  font-size: 14px;
+  color: var(--color-text);
+}
+
+#registration .form input[type="file"].reg-file-input::file-selector-button {
+  margin-right: 12px;
+  padding: 6px 14px;
+  border: 1px solid var(--color-accent);
+  background: var(--color-accent);
+  color: #fff;
+  font-size: 13px;
+  font-weight: 600;
+  cursor: pointer;
+  transition: background 0.25s ease, border-color 0.25s ease;
+}
+
+#registration .form input[type="file"].reg-file-input::file-selector-button:hover {
+  background: var(--color-accent-hover);
+  border-color: var(--color-accent-hover);
+}
+
 #registration .form button[type="submit"] {
   background: var(--color-accent);
   border: 0;
